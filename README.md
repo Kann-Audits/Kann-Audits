@@ -22,9 +22,9 @@
 
 <table>
   <tr>
-    <td align="center" width="190"><h2>74</h2><sub>PRIVATE AUDIT REPORTS</sub></td>
-    <td align="center" width="190"><h2>350</h2><sub>FINDINGS REPORTED</sub></td>
-    <td align="center" width="190"><h2>501</h2><sub>VULNERABILITIES FOUND</sub></td>
+    <td align="center" width="190"><h2>75</h2><sub>PRIVATE AUDIT REPORTS</sub></td>
+    <td align="center" width="190"><h2>359</h2><sub>FINDINGS REPORTED</sub></td>
+    <td align="center" width="190"><h2>510</h2><sub>VULNERABILITIES FOUND</sub></td>
   </tr>
 </table>
 
@@ -39,10 +39,11 @@
 <img src="https://img.shields.io/badge/L-2563eb?style=flat-square" alt="L"> Low &nbsp;&nbsp;&nbsp;
 <img src="https://img.shields.io/badge/I-667085?style=flat-square" alt="I"> Informational
 
-### 2026 &nbsp;·&nbsp; 23 reports
+### 2026 &nbsp;·&nbsp; 24 reports
 
 | Protocol | Type | Findings | Date | Report |
 |:--|:--|:--|:--|:--|
+| **Lengo** | Isolated Lending | <img src="https://img.shields.io/badge/M_2-b54708?style=flat-square" alt="2 Medium"> <img src="https://img.shields.io/badge/L_5-2563eb?style=flat-square" alt="5 Low"> <img src="https://img.shields.io/badge/I_2-667085?style=flat-square" alt="2 Informational"> | December 2026 | <a href="reports/pdf-format/Lengo-security-review-2026-12-09.pdf"><img src="https://img.shields.io/badge/PDF-7047e8?style=flat-square&logo=adobeacrobatreader&logoColor=white" alt="PDF report"></a> <a href="reports/md-format/Lengo-security-review-2026-12-09.md"><img src="https://img.shields.io/badge/MD-3a3a46?style=flat-square&logo=markdown&logoColor=white" alt="Markdown report"></a> |
 | **TrustPoly** | Compensation Engine | <img src="https://img.shields.io/badge/L_7-2563eb?style=flat-square" alt="7 Low"> <img src="https://img.shields.io/badge/I_5-667085?style=flat-square" alt="5 Informational"> | December 2026 | <a href="reports/pdf-format/TrustPoly-security-review-2026-12-03.pdf"><img src="https://img.shields.io/badge/PDF-7047e8?style=flat-square&logo=adobeacrobatreader&logoColor=white" alt="PDF report"></a> <a href="reports/md-format/TrustPoly-security-review-2026-12-03.md"><img src="https://img.shields.io/badge/MD-3a3a46?style=flat-square&logo=markdown&logoColor=white" alt="Markdown report"></a> |
 | **BitChill** | Bitcoin DCA | <img src="https://img.shields.io/badge/L_6-2563eb?style=flat-square" alt="6 Low"> <img src="https://img.shields.io/badge/I_30-667085?style=flat-square" alt="30 Informational"> | December 2026 | <a href="reports/pdf-format/BitChill-security-review-2026-12-02.pdf"><img src="https://img.shields.io/badge/PDF-7047e8?style=flat-square&logo=adobeacrobatreader&logoColor=white" alt="PDF report"></a> <a href="reports/md-format/BitChill-security-review-2026-12-02.md"><img src="https://img.shields.io/badge/MD-3a3a46?style=flat-square&logo=markdown&logoColor=white" alt="Markdown report"></a> |
 | **Autonomo** | x402 Launchpad | <img src="https://img.shields.io/badge/L_2-2563eb?style=flat-square" alt="2 Low"> <img src="https://img.shields.io/badge/I_3-667085?style=flat-square" alt="3 Informational"> | December 2026 | <a href="reports/pdf-format/Autonomo-security-review-2026-12-01.pdf"><img src="https://img.shields.io/badge/PDF-7047e8?style=flat-square&logo=adobeacrobatreader&logoColor=white" alt="PDF report"></a> <a href="reports/md-format/Autonomo-security-review-2026-12-01.md"><img src="https://img.shields.io/badge/MD-3a3a46?style=flat-square&logo=markdown&logoColor=white" alt="Markdown report"></a> |
@@ -88,19 +89,19 @@
 
 | <img src="https://img.shields.io/badge/Critical-a3123a?style=flat-square" alt="Critical"> | <img src="https://img.shields.io/badge/High-d92d20?style=flat-square" alt="High"> | <img src="https://img.shields.io/badge/Medium-b54708?style=flat-square" alt="Medium"> | <img src="https://img.shields.io/badge/Low-2563eb?style=flat-square" alt="Low"> | <img src="https://img.shields.io/badge/Informational-667085?style=flat-square" alt="Informational"> |
 |:-:|:-:|:-:|:-:|:-:|
-| **9** | **34** | **68** | **97** | **142** |
+| **9** | **34** | **70** | **102** | **144** |
 
 </div>
 
 ```mermaid
 %%{init: {"theme": "base", "themeVariables": {"pie1": "#a3123a", "pie2": "#d92d20", "pie3": "#b54708", "pie4": "#2563eb", "pie5": "#667085", "pieStrokeColor": "#ffffff", "pieStrokeWidth": "2px", "pieOuterStrokeWidth": "0px", "pieOpacity": "1", "pieSectionTextColor": "#ffffff", "pieSectionTextSize": "15px", "pieTitleTextColor": "#8b8b99", "pieTitleTextSize": "18px", "pieLegendTextColor": "#8b8b99", "pieLegendTextSize": "15px"}}}%%
 pie showData
-    title 350 findings across 33 published reports
+    title 359 findings across 34 published reports
     "Critical" : 9
     "High" : 34
-    "Medium" : 68
-    "Low" : 97
-    "Informational" : 142
+    "Medium" : 70
+    "Low" : 102
+    "Informational" : 144
 ```
 
 ## How we work
